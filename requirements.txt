@@ -1,0 +1,6 @@
+torch>=2.0.0
+sentencepiece>=0.1.99
+safetensors>=0.3.0
+flask>=2.0.0
+flask-cors>=3.0.0
+requests>=2.25.0
